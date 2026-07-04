@@ -27,7 +27,7 @@
 
 - GitHub: https://github.com/gokul545
 - LinkedIn: www.linkedin.com/in/gokul-naath-kr-7159b3284
-
+- Gmail:gokulnaathgokul07@gmail.com
 ---
 
 ⭐ Thanks for visiting my profile!
