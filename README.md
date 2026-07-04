@@ -26,7 +26,7 @@
 ## 📫 Connect with Me
 
 - GitHub: https://github.com/gokul545
-- LinkedIn: https://linkedin.com/in/gokulnaathkr
+- LinkedIn: www.linkedin.com/in/gokul-naath-kr-7159b3284
 
 ---
 
