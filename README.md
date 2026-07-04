@@ -9,8 +9,8 @@
 ## 🚀 About Me
 
 - 🎓 B.E. Computer Science Engineering Student
-- 💻 Java | Spring Boot | HTML | CSS | JavaScript
-- 🌱 Currently learning AI/ML and DevOps
+- 💻 Java | Spring Boot | AWS EC2 
+- 🌱 Currently learning DevOps tools
 - 🎯 Goal: Become a Full Stack Java Developer
 
 ---
@@ -41,8 +41,8 @@
 
 ## 📫 Connect with Me
 
-- GitHub: https://github.com/YOUR_GITHUB_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN_USERNAME
+- GitHub: https://github.com/gokul545
+- LinkedIn: https://linkedin.com/in/Gokul Naath KR
 
 ---
 
